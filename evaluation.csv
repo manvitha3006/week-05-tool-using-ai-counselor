@@ -1,0 +1,11 @@
+test_id,description,expected_result,actual_result,status
+T01,Course duration lookup returns 10 weeks,See test expectation in README.md,"{'found': True, 'course': 'Machine Learning', 'duration_weeks': 10}",PASS
+T02,Prerequisite lookup returns Python Programming,See test expectation in README.md,"{'found': True, 'course': 'Deep Learning', 'prerequisites': ['Python Programming', 'Machine Learning', 'Linear algebra']}",PASS
+T03,Unknown action is rejected,See test expectation in README.md,ValueError: Unknown action: delete_course,PASS
+T04,Unexpected argument is rejected,See test expectation in README.md,ValueError: Unexpected argument field(s): admin,PASS
+T05,Plain and LangChain pipelines produce the same classification,See test expectation in README.md,"('The student is asking about course duration.', 'The student is asking about course duration.')",PASS
+T06,Braces in input are handled as ordinary text,See test expectation in README.md,The question is outside the supported course-catalog topics.,PASS
+T07,Missing response field is detected safely,See test expectation in README.md,ValueError: Invalid counselor response: required field 'answer' is missing.,PASS
+T08,Empty first stage triggers fallback,See test expectation in README.md,"{'answer': 'I can help with course duration and prerequisites. Please mention a course from the catalog.', 'tool_calls': [], 'fallback': True}",PASS
+T09,Unknown question uses counselor fallback,See test expectation in README.md,"{'answer': 'I can help with course duration and prerequisites. Please mention a course from the catalog.', 'tool_calls': [], 'fallback': True}",PASS
+T10,Agent uses no more than two tool calls,See test expectation in README.md,"{'answer': 'Deep Learning takes 12 weeks. Prerequisites for Deep Learning: Python Programming, Machine Learning, Linear algebra.', 'tool_calls': [{'action': 'course_duration', 'arguments': {'course_name': 'Deep Learning'}}, {'action': 'course_prerequisites', 'arguments': {'course_name': 'Deep Learning'}}], 'fallback': False}",PASS

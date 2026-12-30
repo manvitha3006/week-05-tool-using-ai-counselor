@@ -1,0 +1,53 @@
+[
+  {
+    "course_id": "C101",
+    "name": "Python Programming",
+    "duration_weeks": 6,
+    "prerequisites": []
+  },
+  {
+    "course_id": "C102",
+    "name": "Web Development",
+    "duration_weeks": 8,
+    "prerequisites": [
+      "Basic HTML",
+      "Basic computer skills"
+    ]
+  },
+  {
+    "course_id": "C103",
+    "name": "Machine Learning",
+    "duration_weeks": 10,
+    "prerequisites": [
+      "Python Programming",
+      "Basic statistics"
+    ]
+  },
+  {
+    "course_id": "C104",
+    "name": "Deep Learning",
+    "duration_weeks": 12,
+    "prerequisites": [
+      "Python Programming",
+      "Machine Learning",
+      "Linear algebra"
+    ]
+  },
+  {
+    "course_id": "C105",
+    "name": "Database Systems",
+    "duration_weeks": 7,
+    "prerequisites": [
+      "Basic computer skills"
+    ]
+  },
+  {
+    "course_id": "C106",
+    "name": "Natural Language Processing",
+    "duration_weeks": 9,
+    "prerequisites": [
+      "Python Programming",
+      "Basic statistics"
+    ]
+  }
+]

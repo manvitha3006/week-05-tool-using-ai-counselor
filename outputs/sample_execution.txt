@@ -1,0 +1,20 @@
+Question: What is the duration of Machine Learning?
+Counselor: Machine Learning takes 10 weeks.
+Tool calls: 1
+
+
+Question: What are the prerequisites for Deep Learning?
+Counselor: Prerequisites for Deep Learning: Python Programming, Machine Learning, Linear algebra.
+Tool calls: 1
+
+
+Question: Can you recommend a hostel?
+Counselor: I can help with course duration and prerequisites. Please mention a course from the catalog.
+Tool calls: 0
+
+
+Plain Python pipeline: The student is asking about course duration.
+
+Prompt with braces: You are a campus counselor. Answer this question: What is {course_name}?
+
+Missing-field parser test: Invalid counselor response: required field 'answer' is missing.
